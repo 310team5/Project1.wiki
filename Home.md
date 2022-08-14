@@ -1,0 +1,30 @@
+## CONTRIBUTERS
+-	Dylan Bradshaw: dbra157
+-	Howard Jiang: hjia095
+-	Breanna Jury: bjur781
+-	Cameron Nathan: cnat307
+-	Hanyong (Hannah) Zhang: HZ991
+
+## CONTRIBUTIONS
+Breanna Jury: Prototype design, Repository and Sonarcloud setup, dashboard feature  
+Hannah Zhang: Drawboard feature  
+Howard Jiang: To-do list feature  
+Cameron Nathan: Pomodoro feature  
+
+## MEETINGS
+### Meeting 1 – 28/07/2022
+Attendees: Howard, Breanna, Cameron, Hannah    
+Location: Tutorial
+-	Brainstormed ideas for project
+-	Chose Java as programming language as it is the language that most members have the most experience with
+-	Drafted idea of a productivity hub
+-	Decided on time of next meeting
+### Meeting 2 – 30/07/2022
+Attendees: Howard, Breanna, Cameron, Hannah  
+Location: Zoom
+-	Chose productivity hub as our project idea
+-	Created project proposal document
+-	Decided on list of initial issues/features to create
+-	Assigned features to team members
+-	Outlined basic contributing guidelines
+
