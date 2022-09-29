@@ -12,7 +12,7 @@
 Breanna Jury: Prototype design, Repository and Sonarcloud setup, dashboard feature  
 Hannah Zhang: Drawboard feature  
 Howard Jiang: To-do list feature  
-Cameron Nathan: Pomodoro feature
+Cameron Nathan: Pomodoro feature\
 Skylar Wells: Notes feature. Created and integrated the notes page with the existing app, allowing user to take notes and save them to the computer. Also locked resizability for consistency when using the application  
 
 ## MEETINGS
