@@ -18,9 +18,7 @@ Howard Jiang: To-do list feature
 Cameron Nathan: Pomodoro feature\
 Skylar Wells: Notes feature. Created and integrated the notes page with the existing app, allowing user to take notes and save them to the computer. Also locked resizability for consistency when using the application  
 Daniel Black: refactored common CSS colors into one resources file - added color guide in this file too
-
 Rachel Jeung-McIntyre: Test suite + Creating and moving to do tasks between sections + saving drawings
-
 Ananya Ahluwalia: Constants in Timer.java, refactoring/ renaming global variables for readability and removing magic numbers
 
 ## MEETINGS
