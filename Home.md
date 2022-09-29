@@ -34,7 +34,7 @@ Location: Zoom
 -	Decided on list of initial issues/features to create
 -	Assigned features to team members
 -	Outlined basic contributing guidelines
-### Meeting 2 – 20/09/2022
+### Meeting 3 – 20/09/2022
 Attendees: Daniel, Anayana, Eric Heo, Kian Jazayeri, Skylar Wells. Apologies: Rachel  
 Location: Zoom
 -	Brainstormed fixes and improvements for STUDY
