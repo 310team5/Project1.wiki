@@ -10,6 +10,7 @@
 - Daniel Black: dbla581
 - Rachel Jeung-McIntyre: bondgirl100
 - Ananya Ahluwalia: ananyaahluwalia01
+- Eric Heo: ericheose
 
 ## CONTRIBUTIONS
 Breanna Jury: Prototype design, Repository and Sonarcloud setup, dashboard feature  
@@ -20,6 +21,7 @@ Skylar Wells: Notes feature. Created and integrated the notes page with the exis
 Daniel Black: refactored common CSS colors into one resources file - added color guide in this file too  
 Rachel Jeung-McIntyre: Test suite + Creating and moving to do tasks between sections + saving drawings  
 Ananya Ahluwalia: Constants in Timer.java, refactoring/ renaming global variables for readability and removing magic numbers
+Eric Heo: Improved overall UI/UX of the application by adding tooltips for buttons and adding extra effects such as InnerShadow and DropShadow.
 
 ## MEETINGS
 ### Meeting 1 – 28/07/2022
