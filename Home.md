@@ -4,9 +4,9 @@
 -	Breanna Jury: bjur781
 -	Cameron Nathan: cnat307
 -	Hanyong (Hannah) Zhang: HZ991
-===
+
 ## CONTRIBUTERS A2
--       Skylar Wells: jwel929
+- Skylar Wells: jwel929
 
 ## CONTRIBUTIONS
 Breanna Jury: Prototype design, Repository and Sonarcloud setup, dashboard feature  
