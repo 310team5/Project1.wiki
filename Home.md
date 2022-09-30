@@ -13,15 +13,15 @@
 - Eric Heo: ericheose
 
 ## CONTRIBUTIONS
-Breanna Jury: Prototype design, Repository and Sonarcloud setup, dashboard feature  
-Hannah Zhang: Drawboard feature  
-Howard Jiang: To-do list feature  
-Cameron Nathan: Pomodoro feature\
-Skylar Wells: Notes feature. Created and integrated the notes page with the existing app, allowing user to take notes and save them to the computer. Also locked resizability for consistency when using the application  
-Daniel Black: refactored common CSS colors into one resources file - added color guide in this file too  
-Rachel Jeung-McIntyre: Test suite + Creating and moving to do tasks between sections + saving drawings  
-Ananya Ahluwalia: Constants in Timer.java, refactoring/ renaming global variables for readability and removing magic numbers
-Eric Heo: Improved overall UI/UX of the application by adding tooltips for buttons and adding extra effects such as InnerShadow and DropShadow.
+- Breanna Jury: Prototype design, Repository and Sonarcloud setup, dashboard feature  
+- Hannah Zhang: Drawboard feature  
+- Howard Jiang: To-do list feature  
+- Cameron Nathan: Pomodoro feature\
+- Skylar Wells: Notes feature. Created and integrated the notes page with the existing app, allowing user to take notes and save them to the computer. Also locked resizability for consistency when using the application  
+- Daniel Black: refactored common CSS colors into one resources file - added color guide in this file too  
+- Rachel Jeung-McIntyre: Test suite + Creating and moving to do tasks between sections + saving drawings  
+- Ananya Ahluwalia: Constants in Timer.java, refactoring/ renaming global variables for readability and removing magic numbers
+- Eric Heo: Improved overall UI/UX of the application by adding tooltips for buttons and adding extra effects such as InnerShadow and DropShadow.
 
 ## MEETINGS
 ### Meeting 1 – 28/07/2022
