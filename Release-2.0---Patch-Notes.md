@@ -8,7 +8,7 @@ Lecture Player: Lecture Player is a way that users can display their lecture con
 
 View Notes: Allow users to save notes specifically for different subjects/topics and view these from the notes page. Author - Daniel, 18/10/22
 
-Pop up Timer: Users can now make notes or ToDo lists when they use the pomodoro study strategy timer by popping out the timer in another screen. - Daniel 12/10/2022
+Pop up Timer: Users can now make notes or ToDo lists when they use the pomodoro study strategy timer by popping out the timer in another screen. - Daniel 14/10/2022
 
 
 ## Refactored elements:
