@@ -1,6 +1,6 @@
 # Patch notes - Release 2.0
 ## New features:
-Calendar: Calendar for users to view inside the app, to help with long term time management. Author - Kian, 16/10/22. Patched on 18/10/22 to allow users to add dated events. 
+Calendar: Calendar for users to view inside the app, to help with long term time management. Author - Kian, 16/10/22. 
 
 Study Tips: New study tips page, providing users with recommended study music playlists (hyperlinked), general study tips (can be updated using database), and cafe recommendations (hard-coded for now). Author - Eric, 13/10/22
 
