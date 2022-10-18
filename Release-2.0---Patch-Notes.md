@@ -10,5 +10,7 @@ View Notes: Allow users to save notes specifically for different subjects/topics
 
 ## Refactored elements:
 To-Do page: Refactored the delete button to delete all items instead of only deleting the tasks marked as done. This is more intuitive for users and resolves the fact that there was no way to delete tasks marked as "to do" or "doing". Author - Rachel, 18/10/22
+
 CSS Color Constants: Added global variables for all the colors in the stylesheets. This minimizes css duplication and promotes maintainability - these constant colors now only need to be changes once, in the global declaration, rather than all times throughout the stylesheets. Author - Ananya, 17/10/22
+
 Drawboard: Add a confirmation pop up to ensure the user knows that a drawing has been saved. This improves the user experience and also provides a confirmation of success to assist with manual testing and errors with saving files. Author - Eric, 13/10/22
